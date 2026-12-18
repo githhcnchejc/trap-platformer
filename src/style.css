@@ -294,3 +294,29 @@ code {
     border-right-color: var(--border);
   }
 }
+
+/* Temporary game background — shared by the browser and desktop previews. */
+:root {
+  color-scheme: dark;
+  --text: #c1bed7;
+  --text-h: #f4f1ff;
+  --bg: #101023;
+  --border: rgba(152, 135, 230, 0.22);
+  --code-bg: #24243d;
+  --accent: #b8a3ff;
+  --accent-bg: rgba(184, 163, 255, 0.12);
+  --accent-border: rgba(184, 163, 255, 0.5);
+  --social-bg: rgba(43, 39, 77, 0.72);
+}
+
+body {
+  min-height: 100svh;
+  background-color: #101023;
+  background-image:
+    radial-gradient(ellipse at 50% 30%, rgba(116, 74, 220, 0.36), transparent 65%),
+    linear-gradient(rgba(143, 122, 210, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(143, 122, 210, 0.09) 1px, transparent 1px),
+    linear-gradient(155deg, #1d173a 0%, #101023 60%, #241630 100%);
+  background-size: auto, 40px 40px, 40px 40px, auto;
+  background-attachment: fixed;
+}
